@@ -65,6 +65,10 @@ javier:
   <img src="https://streak-stats.demolab.com?user=javiipardo&locale=es&hide_border=true&border_radius=10&background=1F2328&stroke=30363D&ring=FFC800&fire=FFC800&currStreakNum=F4F5F2&sideNums=F4F5F2&currStreakLabel=FFC800&sideLabels=9DA3AA&dates=9DA3AA" alt="Racha de contribuciones de javiipardo" width="100%">
 </p>
 <p align="center">
+  <img src="https://raw.githubusercontent.com/javiipardo/javiipardo/output/snake.svg" alt="Serpiente comiéndose el gráfico de contribuciones de javiipardo" width="100%">
+</p>
+
+<p align="center">
   <img src="./assets/footer.svg" alt="Gracias por pasar. Si quieres hablar, escríbeme." width="100%"><br><br>
   <img src="https://komarev.com/ghpvc/?username=javiipardo&label=Visitas&color=FFC800&style=for-the-badge&abbreviated=true" alt="Contador de visitas">
 </p>
